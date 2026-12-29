@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B9CFF&center=true&vCenter=true&width=600&lines=ROS+2+%E2%80%A2+Nav2+%E2%80%A2+MoveIt+2;From+simulation+to+real+hardware;Robotics+%E2%80%A2+Control+%E2%80%A2+Embedded" alt="ROS 2, Nav2, MoveIt 2" />
 
-### Mechatronics Engineer · Robotics & ROS 2
+### Mechatronics Engineer · Robotics & Automation
 
 ![Profile views](https://komarev.com/ghpvc/?username=Shalash500&color=blue&label=Profile+views)
 ![Location](https://img.shields.io/badge/Tanta%2C%20Egypt-2188ff?logo=googlemaps&logoColor=white)
